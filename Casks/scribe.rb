@@ -1,6 +1,6 @@
 cask "scribe" do
-  version "0.11.0"
-  sha256 "908c5319ab6325f9b5a9110b16ee802650e1cc05fa13c1ccc6df0652dba62912"
+  version "0.13.0"
+  sha256 "ed2a4f4a49fd5c170bdc5995ee8b775868629af1d3ca4fd0ef5a5adde08b1753"
 
   url "https://quilio.dev/downloads/Scribe-#{version}-macOS-arm64.dmg"
   name "Scribe"
